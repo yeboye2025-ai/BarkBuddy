@@ -1,0 +1,6 @@
+{
+  "name": "BarkBuddy",
+  "description": "A warm, mobile-first pet companion app that translates, analyzes, and interprets your dog's emotional bark signals using AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
